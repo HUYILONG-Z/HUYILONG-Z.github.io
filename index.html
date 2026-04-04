@@ -1,109 +1,157 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>胡一龙 (Yilong Hu) - 个人主页</title>
+    <title>Yilong Hu 胡一龙</title>
     <style>
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
             line-height: 1.6;
-            color: #333;
-            max-width: 800px;
+            color: #222;
+            max-width: 850px;
             margin: 0 auto;
             padding: 2rem;
-            background-color: #fcfcfc;
+            background-color: #ffffff;
         }
-        h1, h2, h3 { color: #111; }
-        h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
-        h2 { border-bottom: 2px solid #eaeaea; padding-bottom: 0.5rem; margin-top: 2.5rem; }
-        a { color: #0366d6; text-decoration: none; }
+        
+        /* 头部样式，模仿原图蓝色的名字 */
+        h1.name { 
+            color: #0056b3; /* 学术蓝 */
+            font-size: 2.2rem; 
+            margin-bottom: 0.2rem; 
+            font-weight: 600;
+        }
+        
+        .header-info {
+            font-size: 1rem;
+            margin-bottom: 2.5rem;
+            line-height: 1.5;
+        }
+
+        /* 章节标题样式 */
+        h2 { 
+            font-size: 1.4rem;
+            color: #222;
+            border-bottom: 1px solid #eee; 
+            padding-bottom: 0.5rem; 
+            margin-top: 2.5rem; 
+            margin-bottom: 1.2rem;
+            font-weight: 600;
+        }
+
+        /* 链接样式 */
+        a { color: #0056b3; text-decoration: none; }
         a:hover { text-decoration: underline; }
-        .contact-info { margin-bottom: 2rem; color: #555; font-size: 0.95rem; }
-        .item { margin-bottom: 1.5rem; }
-        .item-header { display: flex; justify-content: space-between; align-items: baseline; }
-        .item-title { font-weight: bold; font-size: 1.1rem; }
-        .item-date { color: #666; font-size: 0.9rem; }
-        .highlight { background-color: #f1f8ff; padding: 0.2rem 0.4rem; border-radius: 3px; font-size: 0.85rem; color: #0366d6;}
-        ul { padding-left: 1.2rem; }
-        li { margin-bottom: 0.5rem; }
+
+        /* 出版物样式 */
+        .publication { margin-bottom: 1.5rem; }
+        .pub-title { font-weight: 600; display: block; }
+        .pub-authors { display: block; color: #333; }
+        .pub-authors strong { color: #000; } /* 加粗自己的名字 */
+        .pub-venue { font-style: italic; color: #555; }
+        .pub-links { font-size: 0.9rem; margin-top: 0.2rem;}
+
+        /* 教育与经历样式 */
+        .resume-item { margin-bottom: 1.2rem; }
+        .resume-header { font-weight: 600; }
+        .resume-meta { color: #555; font-size: 0.95rem; }
+
+        /* 列表样式 */
+        ul { padding-left: 1.5rem; margin-top: 0.5rem; }
+        li { margin-bottom: 0.3rem; }
     </style>
 </head>
 <body>
 
     <header>
-        <h1>胡一龙 (Yilong Hu)</h1>
-        <div class="contact-info">
-            📧 huyl@mail.dlut.edu.cn | 📍 辽宁大连 | 💻 <a href="https://github.com/你的GitHub用户名" target="_blank">GitHub</a>
+        <h1 class="name">Yilong Hu 胡一龙</h1>
+        <div class="header-info">
+            Algorithm Engineer<br>
+            AI Medical Lab, Alibaba DAMO Academy<br>
+            MSc. Student at Dalian University of Technology<br>
+            <strong>Email:</strong> huyl@mail.dlut.edu.cn<br>
+            <strong>GitHub:</strong> <a href="https://github.com/你的GitHub用户名" target="_blank">github.com/你的GitHub用户名</a>
         </div>
-        <p>大连理工大学硕士研究生，研究方向聚焦于<strong>多模态医学影像分割</strong>与 <strong>AIGC（Stable Diffusion, Flow Matching 等）</strong>。具备从算法创新到工程落地的完整经验，致力于利用生成式 AI 解决医疗与计算机视觉领域的挑战。</p>
     </header>
 
     <section>
-        <h2>🎓 教育背景</h2>
-        <div class="item">
-            <div class="item-header">
-                <span class="item-title">大连理工大学 (985, 双一流)</span>
-                <span class="item-date">2023.09 - 2026.06</span>
+        <h2>Bio</h2>
+        <p>I am currently an Algorithm Engineer at the AI Medical Lab, Alibaba DAMO Academy, working on AI for early screening of colorectal cancer. </p>
+        <p>I am also a Master's student at Dalian University of Technology. My research interests include multimodal medical image segmentation, image/video analysis, and Artificial Intelligence Generated Content (AIGC) such as Stable Diffusion and Flow Matching.</p>
+    </section>
+
+    <section>
+        <h2>Publications</h2>
+        
+        <div class="publication">
+            <span class="pub-title">UniSegDiff: Boosting Unified Lesion Segmentation via a Staged Diffusion Model</span>
+            <span class="pub-authors"><strong>Yilong Hu</strong>, Shijie Chang, Lihe Zhang, Feng Tian, Weibing Sun, Huchuan Lu</span>
+            <span class="pub-venue">Medical Image Computing and Computer Assisted Intervention (MICCAI) 2025</span>
+            <div class="pub-links">
+                <a href="#">[Paper]</a> <a href="https://github.com/你的GitHub用户名/UniSegDiff" target="_blank">[Code]</a>
             </div>
-            <div>硕士 - 新一代电子信息技术</div>
         </div>
-        <div class="item">
-            <div class="item-header">
-                <span class="item-title">吉林大学 (985, 双一流)</span>
-                <span class="item-date">2019.09 - 2023.06</span>
+
+        <div class="publication">
+            <span class="pub-title">MedSegFM: High-Performance Medical Lesion Segmentation via Flow Matching</span>
+            <span class="pub-authors"><strong>Yilong Hu</strong>, Shijie Chang, Lihe Zhang, Zechen Liu, Huchuan Lu</span>
+            <span class="pub-venue">International Journal of Computer Vision (IJCV)</span>
+            <div class="pub-links">
+                <span style="color: #666; font-size: 0.9rem;">Under Review</span>
             </div>
-            <div>学士 - 信息与通信工程</div>
+        </div>
+
+        <div class="publication">
+            <span class="pub-title">D2-MaskDiff: Frequency-Decoupled Discrete Absorbing State Diffusion for Medical Image Segmentation</span>
+            <span class="pub-authors"><strong>Yilong Hu</strong>, et al.</span>
+            <span class="pub-venue">IEEE Transactions on Medical Imaging (TMI)</span>
+            <div class="pub-links">
+                <span style="color: #666; font-size: 0.9rem;">Under Review</span>
+            </div>
         </div>
     </section>
 
     <section>
-        <h2>💻 实习经历</h2>
-        <div class="item">
-            <div class="item-header">
-                <span class="item-title">阿里巴巴达摩院 - 算法工程师 (AI医疗实验室)</span>
-                <span class="item-date">2025.07 - 2025.09</span>
-            </div>
+        <h2>Experience</h2>
+        <div class="resume-item">
+            <div class="resume-header">Alibaba DAMO Academy</div>
+            <div class="resume-meta">Algorithm Engineer, AI Medical Lab | Jul. 2025 - Present</div>
             <ul>
-                <li>参与结直肠癌早筛项目，负责癌前病变腺瘤检出功能的算法研发与迭代。</li>
-                <li>引入生成模型合成额外腺瘤数据扩充训练集，将敏感性提升至48.2%并维持93%特异性，超越当前最优模型。</li>
+                <li>Developed and iterated algorithms for adenoma detection in colorectal cancer screening.</li>
+                <li>Introduced generative models for data synthesis (inpainting), improving adenoma detection sensitivity to 48.2% while maintaining 93% specificity, achieving state-of-the-art performance.</li>
             </ul>
         </div>
-        <div class="item">
-            <div class="item-header">
-                <span class="item-title">得物 - 算法研究员 (视觉方向)</span>
-                <span class="item-date">2025.05 - 2025.07</span>
-            </div>
+        
+        <div class="resume-item">
+            <div class="resume-header">Dewu (Poizon) App</div>
+            <div class="resume-meta">Algorithm Researcher, Computer Vision | May. 2025 - Jul. 2025</div>
             <ul>
-                <li>基于 Stable Diffusion 构建正品图像重建模型，实现真伪判别，模型已在业务端上线。</li>
-                <li>采用迭代奇异值分解解决多类别任务续训中的灾难性遗忘问题。</li>
+                <li>Built authentic image reconstruction models using Stable Diffusion, ControlNet, and AnyText2 for anti-counterfeiting.</li>
+                <li>Deployed core models to production, significantly improving the false recall rate of fake products.</li>
             </ul>
         </div>
     </section>
 
     <section>
-        <h2>📄 学术成果 & 开源项目</h2>
-        <div class="item">
-            <div class="item-header">
-                <span class="item-title">UniSeg Diff: Boosting Unified Lesion Segmentation via a Staged Diffusion Model</span>
-            </div>
-            <div><span class="highlight">MICCAI 2025 (第一作者)</span> | <a href="https://github.com/你的GitHub用户名/UniSegDiff" target="_blank">[Code/代码开源]</a></div>
-            <p>提出分阶段动态调整预测目标的扩散分割框架，在六类病变分割任务达到 SOTA。</p>
+        <h2>Education</h2>
+        <div class="resume-item">
+            <div class="resume-header">Dalian University of Technology</div>
+            <div class="resume-meta">MSc. of New Generation Electronic Information Technology | 2023 - 2026</div>
         </div>
-        <div class="item">
-            <div class="item-header">
-                <span class="item-title">MedSegFM: High-Performance Medical Lesion Segmentation via Flow Matching</span>
-            </div>
-            <div><span class="highlight">IJCV (第一作者)</span></div>
-            <p>提出直接映射策略，将分割与生成统一为同一模型的共轭任务，在五类病变分割任务上达到 SOTA。</p>
+        <div class="resume-item">
+            <div class="resume-header">Jilin University</div>
+            <div class="resume-meta">Bachelor of Information and Communication Engineering | 2019 - 2023</div>
         </div>
-        <div class="item">
-            <div class="item-header">
-                <span class="item-title">D2-MaskDiff: Frequency-Decoupled Discrete Absorbing State Diffusion...</span>
-            </div>
-            <div><span class="highlight">TMI (在投, 第一作者)</span></div>
-            <p>提出离散吸收态马尔可夫链扩散框架，为临床决策提供可解释的边界置信度估计。</p>
-        </div>
+    </section>
+
+    <section>
+        <h2>Honors and Awards</h2>
+        <ul>
+            <li>6th place globally in the RoboMaster Artificial Intelligence Challenge, 2021</li>
+            <li>1st prize in the National Undergraduate Electronics Design Contest (Provincial), 2021</li>
+            <li>Academic Excellence Scholarship (Multiple times)</li>
+        </ul>
     </section>
 
 </body>
